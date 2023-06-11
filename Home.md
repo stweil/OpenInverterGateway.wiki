@@ -23,6 +23,10 @@
 * https://github.com/otti/Growatt_ShineWiFi-S – Open Source Firmware
 * https://github.com/sciurius/Growatt-WiFi-Tools
 
+### Emulation
+
+* https://github.com/OSLL/qemu-xtensa/tree/xtensa-esp8266
+
 ## Other resources
 
 * http://stefanfrings.de/esp8266/index.html
