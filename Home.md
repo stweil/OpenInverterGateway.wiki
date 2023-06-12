@@ -22,6 +22,7 @@
 
 * https://github.com/otti/Growatt_ShineWiFi-S – Open Source Firmware
 * https://github.com/sciurius/Growatt-WiFi-Tools
+* https://www.vromans.org/johan/software/sw_growatt_wifi_protocol.html
 
 ### Emulation
 
