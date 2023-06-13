@@ -31,3 +31,4 @@
 ## Other resources
 
 * http://stefanfrings.de/esp8266/index.html
+* https://github.com/martin-ger/esp_wifi_repeater
