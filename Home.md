@@ -24,6 +24,11 @@
 * https://github.com/sciurius/Growatt-WiFi-Tools
 * https://www.vromans.org/johan/software/sw_growatt_wifi_protocol.html
 
+### MQTT brokers
+
+* https://github.com/eclipse/mosquitto
+* https://github.com/hivemq/hivemq-community-edition
+
 ### Emulation
 
 * https://github.com/OSLL/qemu-xtensa/tree/xtensa-esp8266
