@@ -28,3 +28,19 @@ for reg in $(seq 0 345) $(seq 532 554) $(seq 600 612); do
   curl -d reg=$reg -d val= -d type=16b -d operation=R -d registerType=H http://esp-b4321f.lan/postCommunicationModbus_p && echo && sleep 1;
 done
 ```
+
+### Read input registers
+
+#### 1st group
+```
+for reg in $(seq 0 124); do
+  curl -d reg=$reg -d val= -d type=16b -d operation=R -d registerType=I http://esp-b4321f.lan/postCommunicationModbus_p && echo && sleep 1;
+done
+```
+
+#### 2nd group
+```
+for reg in $(seq 125 249); do
+  curl -d reg=$reg -d val= -d type=16b -d operation=R -d registerType=I http://esp-b4321f.lan/postCommunicationModbus_p && echo && sleep 1;
+done
+```
