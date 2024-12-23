@@ -23,6 +23,7 @@ Then open http://esp-b4321f/ with your web browser.
 ## Read registers
 
 ### Read holding registers
+#### Read all holding registers
 ```
 for reg in $(seq 0 345) $(seq 532 554) $(seq 600 612); do
   curl -d reg=$reg -d val= -d type=16b -d operation=R -d registerType=H http://esp-b4321f.lan/postCommunicationModbus_p
@@ -30,6 +31,12 @@ for reg in $(seq 0 345) $(seq 532 554) $(seq 600 612); do
   sleep 1
 done
 ```
+
+#### Read inverter module power
+```
+curl -d reg=121 -d val= -d type=16b -d operation=R -d registerType=H http://esp-b4321f.lan/postCommunicationModbus_p
+```
+The value is 6 for MIC600, 7 for MIC750, 10 for MIC1000, 15 for MIC1500 and 20 for MIC2000.
 
 ### Read input registers
 
@@ -50,3 +57,16 @@ for reg in $(seq 125 249); do
   sleep 1
 done
 ```
+
+## Write registers
+
+### Write holding register
+#### Switch inverter off
+```
+curl -d reg=0 -d val=0 -d type=16b -d operation=W -d registerType=H http://esp-b4321f.lan/postCommunicationModbus_p
+```
+#### Switch inverter on
+```
+curl -d reg=0 -d val=1 -d type=16b -d operation=W -d registerType=H http://esp-b4321f.lan/postCommunicationModbus_p
+```
+
